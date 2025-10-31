@@ -1,0 +1,31 @@
+header {
+	height: 60px;
+	position: sticky;
+	top: 0;
+	z-index: 3;
+}
+
+nav .logo {
+	width: 40px;
+}
+
+nav .ling a {
+	color: #fff;
+	text-decoration: none;
+}
+
+nav .ling a:hover {
+	color: #00665e;
+}
+
+nav .tombol {
+	background-color: #00665e;
+}
+
+nav .tombol:hover {
+	background-color: #cedc00;
+}
+
+nav .tutup {
+	display: flex;
+}

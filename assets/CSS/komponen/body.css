@@ -1,0 +1,59 @@
+/* -------- home page -------------- */
+
+#hero {
+	height: 60vh;
+	overflow: hidden;
+}
+
+#hero img {
+	margin-top: -100px;
+}
+
+.gradient {
+	height: 60vh;
+	top: 0;
+	background: rgb(33, 37, 41);
+	background: linear-gradient(
+		0deg,
+		rgba(33, 37, 41, 1) 0%,
+		rgba(33, 37, 41, 0) 100%
+	);
+}
+
+.name-hero {
+	bottom: 100px;
+
+	z-index: 2px;
+	margin-left: auto;
+	margin-right: auto;
+	left: 0;
+	right: 0;
+}
+
+/* ---------- login page ------------- */
+.sec-login {
+	height: 100vh;
+}
+
+.sec-login > div {
+	width: 50%;
+}
+
+.form-group input {
+	border-radius: 0;
+	background-color: transparent;
+	border-top: 10px none;
+	border-right: 10px none;
+	border-left: 10px none;
+	border-bottom: 3px solid #cedc00;
+}
+
+.form-group input:focus {
+	box-shadow: none;
+	border-bottom: 3px solid #cedc00;
+}
+
+/* ------- tambah page --------- */
+.cobain {
+	background-color: #cedc00;
+}

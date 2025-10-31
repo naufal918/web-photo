@@ -1,0 +1,22 @@
+.navigasi {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+
+	padding: 0 40px;
+}
+
+.navigasi > a {
+	color: #fff;
+	font-size: 10px;
+	text-decoration: none;
+	padding-top: 2px;
+}
+
+.navigasi > a:hover {
+	color: #cedc00;
+}
+
+.tutup {
+	display: none;
+}

@@ -1,0 +1,22 @@
+@import "komponen/font.css";
+@import "komponen/header.css";
+@import "komponen/body.css";
+@import "komponen/card.css";
+@import "komponen/cobain.css";
+
+/* mobile version */
+@import "mobile/navMobile.css";
+@import "mobile/responsive.css";
+
+/* ------------ custom -------------- */
+.lebar-full {
+	width: 100%;
+}
+
+/* ------------ color ---------------- */
+.mercy {
+	color: #00665e;
+}
+.stabilo {
+	color: #cedc00;
+}
